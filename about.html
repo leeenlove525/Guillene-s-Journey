@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guillene's Journey - About Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&family=Quicksand:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#111;color:#fff;overflow-x:hidden;position:relative;}
+
+.star{position:absolute;width:2px;height:2px;background:#C8A3C9;border-radius:50%;opacity:.7;animation:twinkle 2s infinite alternate;}
+
+@keyframes twinkle{
+0%{transform:scale(1);opacity:.3;}
+50%{transform:scale(1.5);opacity:1;}
+100%{transform:scale(1);opacity:.3;}
+}
+
+header{background:#000;padding:50px 20px 20px;border-bottom:2px solid #C8A3C9;text-align:center;}
+header h1{font-family:'Quicksand';font-size:40px;color:#C8A3C9;}
+
+nav{margin-top:20px;}
+
+.nav-btn{
+position:relative;display:inline-block;margin:8px;padding:12px 28px;
+background:linear-gradient(135deg,#C8A3C9,#583C5E);
+color:#fff;text-decoration:none;border-radius:8px;
+font-family:'Quicksand';
+box-shadow:0 0 5px #C8A3C9,0 0 10px #D7BED7,0 0 15px rgba(255,0,250,.5);
+overflow:hidden;transition:.3s;
+}
+
+.nav-btn span{position:relative;z-index:2;}
+
+.nav-btn::after{
+content:'';position:absolute;top:0;left:-150%;
+width:50%;height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,.6),transparent);
+transform:skewX(-25deg);animation:shine 2s infinite;
+}
+
+@keyframes shine{0%{left:-150%;}100%{left:150%;}}
+
+.nav-btn:hover{
+background:#000;color:#C8A3C9;
+transform:translateY(-3px);
+box-shadow:0 0 10px #C8A3C9,0 0 25px #D7BED7;
+}
+
+section{
+background:rgba(255,0,250,.08);
+padding:50px 25px;margin:30px auto;
+max-width:900px;border-radius:12px;
+backdrop-filter:blur(6px);
+box-shadow:0 0 20px #C8A3C9;
+transition:.3s;
+}
+
+section:hover{transform:translateY(-5px);}
+
+section h2{
+font-family:'Quicksand';
+color:#C8A3C9;margin-bottom:15px;
+text-shadow:0 0 5px #C8A3C9,0 0 15px #D7BED7;
+}
+
+img{
+width: 420px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+footer{
+background:#000;padding:20px;
+border-top:2px solid #C8A3C9;
+margin-top:40px;text-align:center;
+font-family:'Quicksand';
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for(let i=0;i<50;i++){
+let star=document.createElement('div');
+star.className='star';
+star.style.top=Math.random()*100+'%';
+star.style.left=Math.random()*100+'%';
+star.style.width=star.style.height=(Math.random()*3+1)+'px';
+star.style.animationDuration=(Math.random()*2+1)+'s';
+document.body.appendChild(star);
+}
+</script>
+
+<header>
+<h1>Guillene's Journey</h1>
+
+<nav>
+<a href="index.html" class="nav-btn"><span>Home</span></a>
+<a href="about.html" class="nav-btn"><span>About Me</span></a>
+<a href="contacts.html" class="nav-btn"><span>Contacts/SocMed</span></a>
+<a href="goals.html" class="nav-btn"><span>My Goals</span></a>
+<a href="envi.html" class="nav-btn"><span>My Environment</span></a>
+<a href="future.html" class="nav-btn"><span>My Future Me</span></a>
+<a href="street.html" class="nav-btn"><span>Street Photography</span></a>
+<a href="brand.html" class="nav-btn"><span>My Brand, My Logo</span></a>
+<a href="thankyou.html" class="nav-btn"><span>Thank You</span></a>
+</nav>
+</header>
+
+<section>
+<h2>This is all about meee!!!</h2>
+<img src="len.jpg" alt="Profile Picture">
+<img src="len1.jpg" alt="Profile Picture">
+<p>My name is Guillene Cruz, and I am 21 years old. Some people call me Len, Nen, or Gilin, depending on how close they are to me. I am currently a second-year Bachelor of Elementary Education (BEED) student who is passionate about becoming a teacher someday.</p>
+</section>
+
+<section>
+<div class="scrapbook">
+<div class="card">
+<p><b>Full Name:</b> Guillene Cruz</p>
+<p><b>Nickname:</b> Len, Nen, or Gilin</p>
+<p><b>Age:</b> 21 years old</p>
+<p><b>Birthday:</b> May 25, 2004</p>
+<p><b>Zodiac Sign:</b> Gemini</p>
+</section>
+
+<section>
+<h2> My Favorites <3</h2>
+<p><b>Animal:</b> Dog</p>
+<p><b>Color:</b> Purple & Pink</p>
+<p><b>Season:</b> Summer</p>
+<p><b>Food:</b> Carbonara</p>
+<p><b>Drink:</b> Lemonade</p>
+<p><b>Film:</b> Red Film</p>
+<p><b>Anime:</b> One Piece</p>
+<p><b>Music artist:</b> Katseye</p>
+<p><b>Flower:</b> Lily</p>
+<p><b>App:</b> Tiktok</p>
+<p><b>Holiday:</b> New Year</p>
+<p><b>Flavor of Ice cream:</b> Rocky Road</p>
+</section>
+
+<section>
+<h2> Meet my FAMMM <3</h2>
+<img src="family.jpg" alt="Profile Picture">
+<img src="family1.jpg" alt="Profile Picture">
+<p>My family is a small but loving group of people who support one another through everyday challenges and successes. My father works hard as a Food Panda rider, spending long hours on the road to make sure our family’s needs are provided for. His dedication and perseverance inspire me to value hard work and responsibility. My mother is a full-time housewife who takes care of our home and makes sure everything runs smoothly each day. She shows her love through her care, patience, and the warm environment she creates for all of us. ❤️ I also have two sisters who make our home more lively and enjoyable. Even though we sometimes have small disagreements, we always find ways to understand each other and stay close. They are not only my siblings but also my friends who share laughter, stories, and memories with me. Being the youngest in the family, I often receive extra guidance and support from them, which helps me grow and become more confident in myself. 😊 As the youngest member of the family, I feel lucky to be surrounded by people who encourage me and believe in my dreams. Our family may be simple, but we are strong because of our love, respect, and teamwork. We enjoy spending time together, helping each other, and facing life’s challenges as one. For me, my family is my greatest source of happiness, strength, and inspiration every day. 🌟</p>
+</section>
+
+<section>
+<h2> Meet my boyfriend!!</h2>
+<img src="bf.jpg" alt="Profile Picture">
+<img src="bf1.jpg" alt="Profile Picture">
+<p>My boyfriend and I have been together for two years, and during that time, our relationship has grown stronger and more meaningful. He is someone who supports me through both happy and difficult moments, and he always encourages me to do my best. We share many memories together, from simple conversations to special days that made our bond deeper. His care, patience, and understanding make me feel valued and appreciated. Over the past two years, our relationship has taught me the importance of trust, respect, and communication. He is not only my partner but also my friend who listens to me and stays by my side. Even though we sometimes face challenges, we continue to support each other and grow together. I am grateful to have someone like him in my life who brings me happiness and inspiration every day. 💛</p>
+</section>
+
+<section>
+<h2> MY FRIENDS!!</h2>
+<img src="bff.jpg" alt="Profile Picture">
+<img src="bff1.jpg" alt="Profile Picture">
+<img src="bff2.jpg" alt="Profile Picture">
+<img src="bff3.jpg" alt="Profile Picture">
+<p>My friends outside of school are very important to me because they are the people I spend time with during my free moments and personal life. They make me feel comfortable being myself, and we enjoy simple bonding like talking, laughing, and supporting each other through different situations. They remind me that friendship is not only about fun but also about being there for one another when life becomes challenging. My college circle of friends also plays a special role in my life. They are the ones who share my academic journey, help me with school tasks, and motivate me to do my best in my studies. We experience many challenges together, especially during exams and projects, but we also celebrate our achievements as a group. Because of them, my college life feels more enjoyable and meaningful. Aside from them, I also have friends from my outside circle who bring different perspectives and experiences into my life. They help me grow as a person by sharing advice, stories, and encouragement. Even though we may not see each other every day, our friendship remains strong because of the trust and respect we have for one another. I am grateful for all my friends because they make my life happier and more colorful. 🌈</p>
+</section>
+
+<footer>
+© 2026 Guillene's Website
+</footer>
+
+</body>
+</html>

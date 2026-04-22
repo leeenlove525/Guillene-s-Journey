@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guillene's Journey - Thank You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&family=Quicksand:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#111;color:#fff;overflow-x:hidden;position:relative;}
+
+.star{position:absolute;width:2px;height:2px;background:#C8A3C9;border-radius:50%;opacity:.7;animation:twinkle 2s infinite alternate;}
+
+@keyframes twinkle{
+0%{transform:scale(1);opacity:.3;}
+50%{transform:scale(1.5);opacity:1;}
+100%{transform:scale(1);opacity:.3;}
+}
+
+header{background:#000;padding:50px 20px 20px;border-bottom:2px solid #C8A3C9;text-align:center;}
+header h1{font-family:'Quicksand';font-size:40px;color:#C8A3C9;}
+
+nav{margin-top:20px;}
+
+.nav-btn{
+position:relative;display:inline-block;margin:8px;padding:12px 28px;
+background:linear-gradient(135deg,#C8A3C9,#583C5E);
+color:#fff;text-decoration:none;border-radius:8px;
+font-family:'Quicksand';
+box-shadow:0 0 5px #C8A3C9,0 0 10px #D7BED7,0 0 15px rgba(255,0,250,.5);
+overflow:hidden;transition:.3s;
+}
+
+.nav-btn span{position:relative;z-index:2;}
+
+.nav-btn::after{
+content:'';position:absolute;top:0;left:-150%;
+width:50%;height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,.6),transparent);
+transform:skewX(-25deg);animation:shine 2s infinite;
+}
+
+@keyframes shine{0%{left:-150%;}100%{left:150%;}}
+
+.nav-btn:hover{
+background:#000;color:#C8A3C9;
+transform:translateY(-3px);
+box-shadow:0 0 10px #C8A3C9,0 0 25px #D7BED7;
+}
+
+section{
+background:rgba(255,0,250,.08);
+padding:50px 25px;margin:30px auto;
+max-width:900px;border-radius:12px;
+backdrop-filter:blur(6px);
+box-shadow:0 0 20px #C8A3C9;
+transition:.3s;
+}
+
+section:hover{transform:translateY(-5px);}
+
+section h2{
+font-family:'Quicksand';
+color:#C8A3C9;margin-bottom:15px;
+text-shadow:0 0 5px #C8A3C9,0 0 15px #D7BED7;
+}
+
+img{
+width:410px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+footer{
+background:#000;padding:20px;
+border-top:2px solid #C8A3C9;
+margin-top:40px;text-align:center;
+font-family:'Quicksand';
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for(let i=0;i<50;i++){
+let star=document.createElement('div');
+star.className='star';
+star.style.top=Math.random()*100+'%';
+star.style.left=Math.random()*100+'%';
+star.style.width=star.style.height=(Math.random()*3+1)+'px';
+star.style.animationDuration=(Math.random()*2+1)+'s';
+document.body.appendChild(star);
+}
+</script>
+
+<header>
+<h1>Guillene's Journey</h1>
+
+<nav>
+<a href="index.html" class="nav-btn"><span>Home</span></a>
+<a href="about.html" class="nav-btn"><span>About Me</span></a>
+<a href="contacts.html" class="nav-btn"><span>Contacts/SocMed</span></a>
+<a href="goals.html" class="nav-btn"><span>My Goals</span></a>
+<a href="envi.html" class="nav-btn"><span>My Environment</span></a>
+<a href="future.html" class="nav-btn"><span>My Future Me</span></a>
+<a href="street.html" class="nav-btn"><span>Street Photography</span></a>
+<a href="brand.html" class="nav-btn"><span>My Brand, My Logo</span></a>
+<a href="thankyou.html" class="nav-btn"><span>Thank You</span></a>
+</nav>
+</header>
+
+<section>
+<h2> THANK YOU BESTIEE!! <3</h2>
+<p> Thank you for visiting my website! I truly appreciate you taking the time to explore my page and learn more about me, my experiences, and my goals. Your visit means a lot to me, especially as I share my journey as an education student who dreams of becoming a passionate and successful teacher in the future. I hope you found something meaningful and inspiring while browsing my work. This website represents a part of who I am, my growth, and my aspirations. Thank you again for your support and time, it is greatly appreciated. I hope to continue learning, growing, and sharing more with you in the future. 🌟</p>
+</section>
+
+</section>
+<img src="me.jpg" alt="Profile Picture">
+<img src="me1.jpg" alt="Profile Picture">
+<img src="me2.jpg" alt="Profile Picture">
+<img src="me3.jpg" alt="Profile Picture">
+</section>
+
+<footer>
+© 2026 Guillene's Website
+</footer>
+
+</body>
+</html>
